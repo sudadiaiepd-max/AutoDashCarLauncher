@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Outer halo -->
+    <path
+        android:fillColor="#4422D3EE"
+        android:pathData="M18,2 A16,16 0 1,1 17.99,2 Z" />
+    <!-- Automotive navigation chevron -->
+    <path
+        android:fillColor="#22D3EE"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:pathData="M18,6 L27,27 L18,22.5 L9,27 Z" />
+</vector>

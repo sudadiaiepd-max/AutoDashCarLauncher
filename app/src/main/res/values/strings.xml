@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoDash</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_map">Peta</string>
+    <string name="tab_search">Navigasi</string>
+    <string name="tab_apps">Aplikasi</string>
+    <string name="tab_settings">Pengaturan</string>
+
+    <string name="gps_searching">Mencari GPS…</string>
+    <string name="gps_locked">GPS Aktif</string>
+    <string name="gps_simulated">Mode Simulasi</string>
+    <string name="gps_permission_needed">Izin Lokasi Diperlukan</string>
+
+    <string name="search_hint">Cari tujuan, alamat, atau tempat…</string>
+    <string name="btn_search">Cari</string>
+    <string name="btn_navigate">Mulai Navigasi</string>
+    <string name="btn_stop_nav">Hentikan</string>
+    <string name="btn_recenter">Pusatkan</string>
+    <string name="btn_set_home_launcher">Jadikan Home Launcher Default</string>
+    <string name="btn_system_settings">Pengaturan Tablet</string>
+
+    <string name="saved_home">Rumah</string>
+    <string name="saved_work">Kantor</string>
+    <string name="save_current_as_home">Simpan Posisi Jadi Rumah</string>
+    <string name="save_current_as_work">Simpan Posisi Jadi Kantor</string>
+</resources>
