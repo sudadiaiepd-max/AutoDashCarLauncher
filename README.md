@@ -21,10 +21,9 @@
 
 ## Cara Memasang di Tablet Huawei
 
-1. Salin file APK hasil build:
-   `app/build/outputs/apk/debug/app-debug.apk`
-   ke tablet Huawei Anda (melalui kabel USB, Bluetooth, atau cloud).
-2. Di tablet Huawei, buka file `app-debug.apk` dan izinkan pemasangan dari sumber tidak dikenal (*Install unknown apps*).
+1. **Unduh langsung APK dari tablet Huawei Anda:**
+   - [Download AutoDash-v1.0.0-debug.apk](https://github.com/sudadiaiepd-max/AutoDashCarLauncher/raw/main/apk/AutoDash-v1.0.0-debug.apk) (6,8 MB, siap pasang — tersedia juga di tab **Actions → Build AutoDash APK**).
+2. Di tablet Huawei, buka file `.apk` yang terunduh dan izinkan pemasangan dari sumber tidak dikenal (*Install unknown apps*).
 3. Buka **AutoDash**, lalu berikan **Izin Lokasi (GPS)** saat diminta.
 4. Untuk menjadikannya tampilan utama otomatis saat tablet menyala:
    - Buka tab **Pengaturan** di dock kiri AutoDash.
