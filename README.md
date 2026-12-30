@@ -1,6 +1,6 @@
-# AutoDash — Car Dashboard & Navigasi GPS Mandiri (Android 8+ / Bebas GMS)
+# DADI DASHBOARD — Car Dashboard & Navigasi GPS Mandiri (Android 8+ / Bebas GMS)
 
-**AutoDash** adalah aplikasi **Car Dashboard & Home Launcher mandiri** bergaya Android Auto (*widescreen landscape*) yang dirancang khusus untuk dipasang di tablet Android maupun **tablet Huawei (EMUI / HarmonyOS)** **tanpa ketergantungan Google Play Services (GMS)**.
+**DADI DASHBOARD** adalah aplikasi **Car Dashboard & Home Launcher mandiri** bergaya Android Auto (*widescreen landscape*) yang dirancang khusus untuk dipasang di tablet Android maupun **tablet Huawei (EMUI / HarmonyOS)** **tanpa ketergantungan Google Play Services (GMS)**.
 
 ## Fitur Utama
 
@@ -22,12 +22,12 @@
 ## Cara Memasang di Tablet Huawei
 
 1. **Unduh langsung APK dari tablet Huawei Anda:**
-   - [Download AutoDash-v1.0.0-debug.apk](https://github.com/sudadiaiepd-max/AutoDashCarLauncher/raw/main/apk/AutoDash-v1.0.0-debug.apk) (6,8 MB, siap pasang — tersedia juga di tab **Actions → Build AutoDash APK**).
+   - [Download DADI-DASHBOARD-v1.0.1-debug.apk](https://github.com/sudadiaiepd-max/AutoDashCarLauncher/raw/main/apk/DADI-DASHBOARD-v1.0.1-debug.apk) (6,8 MB, siap pasang — tersedia juga di tab **Actions → Build DADI DASHBOARD APK**).
 2. Di tablet Huawei, buka file `.apk` yang terunduh dan izinkan pemasangan dari sumber tidak dikenal (*Install unknown apps*).
-3. Buka **AutoDash**, lalu berikan **Izin Lokasi (GPS)** saat diminta.
+3. Buka **DADI DASHBOARD**, lalu berikan **Izin Lokasi (GPS)** saat diminta.
 4. Untuk menjadikannya tampilan utama otomatis saat tablet menyala:
-   - Buka tab **Pengaturan** di dock kiri AutoDash.
-   - Tap **"Jadikan Home Launcher Default"**, lalu pilih **AutoDash** pada daftar aplikasi Beranda (*Default Home App* di EMUI / HarmonyOS).
+   - Buka tab **Pengaturan** di dock kiri DADI DASHBOARD.
+   - Tap **"Jadikan Home Launcher Default"**, lalu pilih **DADI DASHBOARD** pada daftar aplikasi Beranda (*Default Home App* di EMUI / HarmonyOS).
 
 ## Build Ulang dari Source Code
 

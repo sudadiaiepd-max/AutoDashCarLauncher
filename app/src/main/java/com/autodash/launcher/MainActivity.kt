@@ -1165,9 +1165,9 @@ class MainActivity : AppCompatActivity(), LocationListener {
 
     private fun updateHomeLauncherStatusText() {
         binding.tvLauncherStatus.text = if (isDefaultHomeLauncher()) {
-            "Status: AKTIF — AutoDash sudah menjadi Home Launcher utama tablet ini."
+            "Status: AKTIF — DADI DASHBOARD sudah menjadi Home Launcher utama tablet ini."
         } else {
-            "Status: Belum default. Tap tombol di bawah lalu pilih AutoDash sebagai aplikasi Beranda (Home) agar otomatis tampil saat tablet menyala."
+            "Status: Belum default. Tap tombol di bawah lalu pilih DADI DASHBOARD sebagai aplikasi Beranda (Home) agar otomatis tampil saat tablet menyala."
         }
     }
 
